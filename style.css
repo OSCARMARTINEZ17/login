@@ -1,0 +1,172 @@
+/* style.css */
+/* Estilos compartidos para login.php, register.php y dashboard.php */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.caja {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 320px;
+}
+
+.caja h2 {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 4px;
+    font-size: 14px;
+}
+
+label.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    margin-top: 14px;
+}
+
+label.checkbox input {
+    width: auto;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.campo-contrasena {
+    position: relative;
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.campo-contrasena input {
+    border: none;
+    border-radius: 0;
+    flex: 1;
+    padding-right: 8px;
+}
+
+.campo-contrasena input:focus {
+    outline: none;
+}
+
+.btn-ver-contrasena {
+    position: static;
+    transform: none;
+    flex-shrink: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px 10px;
+    margin: 0;
+    width: auto;
+    font-size: 16px;
+    line-height: 1;
+    color: #666;
+}
+
+.btn-ver-contrasena:hover {
+    color: #222;
+}
+
+.campo-contrasena:focus-within {
+    border-color: #888;
+}
+
+button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 10px;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Botón azul: login */
+.btn-login {
+    background: #2563eb;
+}
+.btn-login:hover {
+    background: #1e4fc4;
+}
+
+/* Botón verde: registro */
+.btn-register {
+    background: #16a34a;
+}
+.btn-register:hover {
+    background: #128a3e;
+}
+
+.error {
+    color: #c0392b;
+    font-size: 14px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.errores {
+    color: #c0392b;
+    font-size: 14px;
+    margin-top: 10px;
+}
+.errores ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+.exito {
+    color: #16a34a;
+    font-size: 14px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.enlace {
+    text-align: center;
+    margin-top: 14px;
+    font-size: 14px;
+}
+
+/* Dashboard */
+.caja-dashboard {
+    width: 360px;
+    text-align: center;
+}
+
+a.salir {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 16px;
+    background: #c0392b;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+}
+a.salir:hover {
+    background: #962d20;
+}
